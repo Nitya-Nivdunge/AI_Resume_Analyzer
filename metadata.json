@@ -1,0 +1,5 @@
+{
+  "name": "MindMatch AI: Agentic Recruitment Engine",
+  "description": "A high-performance AI automation tool designed for HR teams to perform semantic resume matching, gap analysis, and automated interview generation using agentic multi-step reasoning.",
+  "requestFramePermissions": []
+}
